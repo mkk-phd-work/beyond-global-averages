@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering
+\caption{M5 real-world comparison for \texttt{snap\_flag} ($\mathrm{PFI}_{\mathrm{global}} = 0.068$) and \texttt{holiday\_flag} ($\mathrm{PFI}_{\mathrm{global}} = 0.025$) across all nine State~$\times$~Category series ($P = 20$ repeats, 95\% bootstrap CIs). Wall-clock time (\texttt{xeries}): $\mathrm{PFI}_{\mathrm{global}}$ = 7.54~s, $\mathrm{PFI}_{\mathrm{global}\to s}$ = 7.56~s, $\mathrm{PFI}_{\mathrm{cond}}$ = 10.62~s, TreeSHAP = 1.58~s.}
+\label{tab:05_m5_baselines}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+& \multicolumn{3}{c}{\textbf{\texttt{snap\_flag}}} & \multicolumn{3}{c}{\textbf{\texttt{holiday\_flag}}} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+\textbf{Series} & $\mathbf{PFI}_{\mathbf{global}\to s}$ & $\mathbf{PFI}_{\mathbf{cond}}$ \textbf{[95\% CI]} & \textbf{SHAP} $|\phi|$ \textbf{(\%)} & $\mathbf{PFI}_{\mathbf{global}\to s}$ & $\mathbf{PFI}_{\mathbf{cond}}$ \textbf{[95\% CI]} & \textbf{SHAP} $|\phi|$ \textbf{(\%)} \\
+\midrule
+\texttt{CA\_FOODS} & 0.065 & 0.064 [0.062, 0.065] & 0.141 (13.0\%) & 0.030 & 0.030 [0.029, 0.032] & 0.042 (3.9\%) \\
+\texttt{CA\_HOBBIES} & 0.018 & 0.019 [0.018, 0.021] & 0.111 (10.5\%) & 0.029 & 0.028 [0.027, 0.029] & 0.044 (4.1\%) \\
+\texttt{CA\_HOUSEHOLD} & 0.013 & 0.014 [0.013, 0.014] & 0.108 (10.7\%) & 0.019 & 0.019 [0.019, 0.020] & 0.041 (4.1\%) \\
+\texttt{TX\_FOODS} & 0.196 & 0.193 [0.190, 0.196] & 0.194 (16.8\%) & 0.018 & 0.020 [0.019, 0.021] & 0.042 (3.6\%) \\
+\texttt{TX\_HOBBIES} & 0.015 & 0.015 [0.014, 0.016] & 0.107 (10.0\%) & 0.026 & 0.026 [0.025, 0.027] & 0.044 (4.1\%) \\
+\texttt{TX\_HOUSEHOLD} & 0.015 & 0.014 [0.013, 0.014] & 0.105 (10.1\%) & 0.017 & 0.018 [0.017, 0.019] & 0.043 (4.1\%) \\
+\texttt{WI\_FOODS} & 0.259 & 0.257 [0.253, 0.260] & 0.213 (17.7\%) & 0.017 & 0.019 [0.018, 0.019] & 0.044 (3.6\%) \\
+\texttt{WI\_HOBBIES} & 0.018 & 0.017 [0.016, 0.018] & 0.097 (9.4\%) & 0.039 & 0.040 [0.039, 0.042] & 0.050 (4.8\%) \\
+\texttt{WI\_HOUSEHOLD} & 0.015 & 0.014 [0.014, 0.015] & 0.095 (9.1\%) & 0.028 & 0.028 [0.027, 0.029] & 0.049 (4.7\%) \\
+\bottomrule
+\end{tabular}
+\end{table*}

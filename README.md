@@ -23,6 +23,17 @@ The implementation follows a modern global forecasting setup:
 - LightGBM as the predictive backbone
 - per-series conditional permutation feature importance with xeries
 
+## Notebooks
+
+All supporting experiments live in `notebooks/`:
+
+- `01_exogenous_features.ipynb`: Synthetic multi-series benchmark with Optuna tuning, per-series importance, and OOD distribution shift analysis.
+- `01_analysis.ipynb`: 20-seed robustness sweep (Optuna-retuned pipeline) evaluating gap stability across random seeds.
+- `02_analysis_fixed_model.ipynb`: Fixed-model evaluation across multiple synthetic test seeds.
+- `03_m5_exog.ipynb`: Real-world M5 State × Category retail benchmark with SNAP and holiday features.
+- `04_baseline_comparison_and_uncertainty.ipynb`: Four-method baseline comparison (pooled global PFI, global permutation scored per series, per-series conditional PFI via `xeries`, and exact TreeSHAP), exact loss-decomposition checks, 20-seed bootstrap CIs / Wilcoxon / sign tests, fixed-hyperparameter variance diagnosis, M5 comparison, and publication-grade large-font figures (Figures 1–6).
+
+Set `M5_RAW_DIR` if your M5 CSV files (`calendar.csv`, `sales_train_validation.csv`) are stored outside `data/raw/m5-forecasting-accuracy/`, or download them with `download_m5.py`.
 
 This repository emphasizes transparency and reproducibility over production deployment.
 

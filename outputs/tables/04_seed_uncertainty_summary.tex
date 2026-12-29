@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering
+\caption{Statistical summary across 20 random seeds (Optuna-retuned pipeline from Figure~\ref{fig:02_seed_gap_stability_subplots}) with 95\% bootstrap CIs (10{,}000 resamples), exact two-sided Wilcoxon signed-rank $p$-values on $\Delta = \mathrm{PFI}_{\mathrm{cond}} - \mathrm{PFI}_{\mathrm{global}}$, normalized per-seed ratio $\mathrm{PFI}_{\mathrm{cond}}/\mathrm{PFI}_{\mathrm{global}}$, and fixed-hyperparameter (Fixed-HP) std across the same 20 seeds.}
+\label{tab:04_seed_uncertainty}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+\textbf{Feature} & \textbf{Group} & $\mathrm{PFI}_{\mathrm{cond}}$ \textbf{(Mean$\pm$SD)} & $\Delta$ \textbf{[95\% CI]} & \textbf{Sign} & \textbf{Wilcoxon $p$} & \textbf{Ratio [95\% CI]} & \textbf{Fixed-HP SD} \\
+\midrule
+\texttt{exog\_feature\_1} & \texttt{group\_a} & 0.28$\pm$0.15 & +0.152 [+0.116, +0.183] & 20/20 $+$ & $<10^{-5}$ & 2.27 [2.18, 2.37] & 0.01 \\
+\texttt{exog\_feature\_1} & \texttt{group\_b} & 0.02$\pm$0.02 & -0.111 [-0.134, -0.084] & 20/20 $-$ & $<10^{-5}$ & 0.09 [0.05, 0.14] & 0.00 \\
+\texttt{exog\_feature\_2} & \texttt{group\_a} & 0.00$\pm$0.01 & -0.266 [-0.303, -0.224] & 20/20 $-$ & $<10^{-5}$ & 0.02 [0.01, 0.02] & 0.00 \\
+\texttt{exog\_feature\_2} & \texttt{group\_b} & 0.54$\pm$0.19 & +0.268 [+0.225, +0.306] & 20/20 $+$ & $<10^{-5}$ & 1.99 [1.98, 2.00] & 0.02 \\
+\texttt{exog\_feature\_3} & \texttt{group\_a} & 0.36$\pm$0.07 & +0.002 [-0.002, +0.005] & 11/20 $+$ & 0.452 & 1.00 [0.99, 1.01] & 0.01 \\
+\texttt{exog\_feature\_3} & \texttt{group\_b} & 0.36$\pm$0.06 & +0.000 [-0.003, +0.003] & 10/20 $+$ & 0.985 & 1.00 [0.99, 1.01] & 0.01 \\
+\bottomrule
+\end{tabular}
+\end{table*}

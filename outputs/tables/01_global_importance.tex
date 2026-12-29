@@ -1,16 +1,19 @@
-\begin{table}
-\caption{Global feature importance scores.}
+\begin{table}[t]
+\centering
+\caption{Unconditional global PFI scores on the synthetic benchmark ($P = 40$ permutations).}
 \label{tab:01_global_importance}
-\begin{tabular}{lrr}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccc@{}}
 \toprule
-feature & importance & std \\
+\textbf{Feature} & \textbf{Importance} & \textbf{Std} & \textbf{95\% CI} \\
 \midrule
-lag_1 & 0.4234 & 0.0054 \\
-exog_feature_3 & 0.4065 & 0.0055 \\
-exog_feature_2 & 0.3258 & 0.0077 \\
-exog_feature_1 & 0.1853 & 0.0036 \\
-lag_3 & 0.0822 & 0.0017 \\
-lag_2 & 0.0468 & 0.0009 \\
+\texttt{lag\_1} & 0.6521 & 0.0081 & [0.650, 0.655] \\
+\texttt{exog\_feature\_3} & 0.4072 & 0.0049 & [0.406, 0.409] \\
+\texttt{exog\_feature\_2} & 0.3297 & 0.0067 & [0.328, 0.332] \\
+\texttt{exog\_feature\_1} & 0.3047 & 0.0045 & [0.303, 0.306] \\
+\texttt{lag\_3} & 0.1095 & 0.0019 & [0.109, 0.110] \\
+\texttt{lag\_2} & 0.0701 & 0.0016 & [0.070, 0.071] \\
 \bottomrule
 \end{tabular}
 \end{table}
